@@ -1,6 +1,6 @@
 # Sudha Nepali POS System
 
-A modern, feature-rich Point of Sale (POS) system built with Next.js 14, TypeScript, and Tailwind CSS. Designed for Nepali businesses with multi-language support, role-based access control, and specialized features for different business types.
+A modern, feature-rich Point of Sale (POS) system built with Next.js 16, TypeScript, and Tailwind CSS. Designed for Nepali businesses with multi-language support, role-based access control, and specialized features for different business types.
 
 ## ✨ Features
 
@@ -33,15 +33,14 @@ A modern, feature-rich Point of Sale (POS) system built with Next.js 14, TypeScr
 ## 🚀 Quick Start
 
 ### Prerequisites
-- Node.js 18+ 
-- npm or yarn
+- Node.js 24 (see `.nvmrc`)
 
 ### Installation
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/sudha-nepali-pos.git
-cd sudha-nepali-pos
+git clone https://github.com/Ashutosh-Neupane/responsive-pos.git
+cd responsive-pos
 
 # Install dependencies
 npm install
@@ -70,9 +69,11 @@ Open [http://localhost:3000](http://localhost:3000) to view the application.
 - Email: `staff@shudhanepali.com`
 - Password: `password`
 
+> This is a demo: data lives in the browser and the accounts above are samples. Add a real backend and login before using it in a shop.
+
 ## 📱 Tech Stack
 
-- **Framework**: Next.js 14 (App Router)
+- **Framework**: Next.js 16 (App Router)
 - **Language**: TypeScript
 - **Styling**: Tailwind CSS
 - **State Management**: Zustand
@@ -83,7 +84,7 @@ Open [http://localhost:3000](http://localhost:3000) to view the application.
 ## 🏗️ Project Structure
 
 ```
-pos-system-enhancements/
+responsive-pos/
 ├── app/
 │   ├── dashboard/          # Dashboard pages
 │   │   ├── pos/           # Point of Sale
@@ -136,7 +137,7 @@ pos-system-enhancements/
 
 ### Deploy to Vercel
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yourusername/sudha-nepali-pos)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Ashutosh-Neupane/responsive-pos)
 
 Or manually:
 
